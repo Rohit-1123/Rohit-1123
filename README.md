@@ -1,32 +1,45 @@
-<img src="banner.svg" width="100%" alt="Enugula Rohit. I build desktop apps and secure networks.">
+<a name="top"><img src="banner.svg" width="100%" alt="Enugula Rohit. I build desktop apps and secure networks."></a>
 
 I'm Rohit, a B.Tech Computer Science student specializing in cybersecurity at SRM Institute of Science and Technology, Chennai. I build desktop apps and secure networks, and I'm currently working on MeshGuard, a self-hosted zero-trust mesh network.
 
-## Nudge
+## Seek
 
-<a href="https://github.com/Rohit-1123/Nudge"><img src="https://raw.githubusercontent.com/Rohit-1123/Nudge/main/docs/pets.png" width="320" alt="Nudge's two companions: a grey cat frowning at youtube.com and a happy dog celebrating a finished session"></a>
+<a href="https://github.com/Rohit-1123/Seek"><img src="seek.png" width="100%" alt="Seek showing results for the word solar, grouped by kind, with a preview of a PDF report beside them"></a>
 
-A cat or dog that lives on your Windows desktop and keeps you focused.
+A fast, private launcher and file search for Windows. Press Alt+Space, type, and hit Enter.
 
-[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-10201f?style=for-the-badge)](https://github.com/Rohit-1123/Nudge/releases/latest/download/Nudge-Setup.exe)
-[![View code](https://img.shields.io/badge/View_code-10201f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohit-1123/Nudge)
+[![Download for Windows](https://img.shields.io/badge/Download_for_Windows-10201f?style=for-the-badge)](https://github.com/Rohit-1123/Seek/releases/latest)
+[![View on GitHub](https://img.shields.io/badge/View_on_GitHub-10201f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohit-1123/Seek)
 
 ## Skills
 
-![Python](https://img.shields.io/badge/Python-10201f?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-10201f?style=for-the-badge&logo=openjdk&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-10201f?style=for-the-badge&logo=typescript&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-10201f?style=for-the-badge&logo=rust&logoColor=white)
-![React](https://img.shields.io/badge/React-10201f?style=for-the-badge&logo=react&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-10201f?style=for-the-badge&logo=fastapi&logoColor=white)
-![Tauri](https://img.shields.io/badge/Tauri-10201f?style=for-the-badge&logo=tauri&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-10201f?style=for-the-badge&logo=pytorch&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-10201f?style=for-the-badge&logo=docker&logoColor=white)
-![Burp Suite](https://img.shields.io/badge/Burp_Suite-10201f?style=for-the-badge&logo=burpsuite&logoColor=white)
-![OWASP ZAP](https://img.shields.io/badge/OWASP_ZAP-10201f?style=for-the-badge&logo=zap&logoColor=white)
-![Splunk](https://img.shields.io/badge/Splunk-10201f?style=for-the-badge)
+<a name="skill-python"><img src="https://img.shields.io/badge/Python-10201f?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
+<a name="skill-java"><img src="https://img.shields.io/badge/Java-10201f?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></a>
+<a name="skill-typescript"><img src="https://img.shields.io/badge/TypeScript-10201f?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
+<a name="skill-rust"><img src="https://img.shields.io/badge/Rust-10201f?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust"></a>
+<a name="skill-react"><img src="https://img.shields.io/badge/React-10201f?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React"></a>
+<a name="skill-fastapi"><img src="https://img.shields.io/badge/FastAPI-10201f?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
+<a name="skill-tauri"><img src="https://img.shields.io/badge/Tauri-10201f?style=for-the-badge&amp;logo=tauri&amp;logoColor=white" alt="Tauri"></a>
+<a name="skill-pytorch"><img src="https://img.shields.io/badge/PyTorch-10201f?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"></a>
+<a name="skill-docker"><img src="https://img.shields.io/badge/Docker-10201f?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"></a>
+<a name="skill-burp-suite"><img src="https://img.shields.io/badge/Burp_Suite-10201f?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"></a>
+<a name="skill-owasp-zap"><img src="https://img.shields.io/badge/OWASP_ZAP-10201f?style=for-the-badge&amp;logo=zap&amp;logoColor=white" alt="OWASP ZAP"></a>
+<a name="skill-splunk"><img src="https://img.shields.io/badge/Splunk-10201f?style=for-the-badge" alt="Splunk"></a>
 
 ## Projects
+
+<details>
+<summary><b>Seek</b>: a launcher and file search for Windows</summary>
+<br>
+
+- Finds files and folders on all your fixed drives, even with typos.
+- Searches inside text, Markdown, CSV, source code, Word and PDF files.
+- Narrows results with filters such as `ext:pdf`, `size:>100mb` and `modified:today`.
+- Opens apps, previews files, and has a built-in calculator and unit converter.
+- Runs locally, with no telemetry and no account.
+- Built with Rust, Tauri, React, TypeScript and SQLite.
+
+</details>
 
 <details>
 <summary><b>Nudge</b>: a focus companion for Windows</summary>
@@ -37,6 +50,7 @@ A cat or dog that lives on your Windows desktop and keeps you focused.
 - Tracks tasks, daily goals and streaks, and your companion levels up as you go.
 - Needs no account and keeps your data on your computer.
 - Built with Rust, Tauri, React, TypeScript and SQLite, plus an extension for Chromium browsers.
+- [View Nudge on GitHub](https://github.com/Rohit-1123/Nudge)
 
 </details>
 
@@ -55,7 +69,7 @@ My college minor project. A mesh network links devices directly to each other, a
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/snake-dark.svg">
-  <img src="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph">
+  <a name="snake"><img src="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph"></a>
 </picture>
 
 ## Contact

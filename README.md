@@ -1,6 +1,15 @@
-<a name="top"><img src="banner.svg" width="100%" alt="Enugula Rohit. I build desktop apps and secure networks."></a>
+<a name="top"><img src="banner.svg" width="100%" alt="Enugula Rohit. I build desktop apps and secure networks. Beside the name, a map of seven projects linked where they share a language."></a>
 
-I'm Rohit, a B.Tech Computer Science student specializing in cybersecurity at SRM Institute of Science and Technology, Chennai. I build desktop apps and secure networks.
+<sub>The banner is a map of my projects, and every link is a language they share. The gold ones are Windows apps you can install today.</sub>
+
+## About me
+
+- **Cybersecurity student** at SRM Institute of Science and Technology, Chennai
+- **Ships real Windows apps**, with public downloads for Seek, Nudge and Rebuilt
+- **Privacy first:** Seek and Nudge need no account and keep your data on your computer
+- **Works across the stack**, from Rust and Python to TypeScript and React
+- **Hands-on with attack and defence**, using Burp Suite, OWASP ZAP and Splunk
+- **Turns AI into useful tools**, from chatting with PDFs to finding cooler walking routes on campus
 
 ## Seek
 
@@ -13,15 +22,20 @@ A fast, private launcher and file search for Windows. Press Alt+Space, type, and
 
 ## Skills
 
-<a name="skill-python"><img src="https://img.shields.io/badge/Python-10201f?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
-<a name="skill-java"><img src="https://img.shields.io/badge/Java-10201f?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></a>
-<a name="skill-typescript"><img src="https://img.shields.io/badge/TypeScript-10201f?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
+**Desktop and web**<br>
 <a name="skill-rust"><img src="https://img.shields.io/badge/Rust-10201f?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust"></a>
-<a name="skill-react"><img src="https://img.shields.io/badge/React-10201f?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React"></a>
-<a name="skill-fastapi"><img src="https://img.shields.io/badge/FastAPI-10201f?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
 <a name="skill-tauri"><img src="https://img.shields.io/badge/Tauri-10201f?style=for-the-badge&amp;logo=tauri&amp;logoColor=white" alt="Tauri"></a>
+<a name="skill-typescript"><img src="https://img.shields.io/badge/TypeScript-10201f?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
+<a name="skill-react"><img src="https://img.shields.io/badge/React-10201f?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React"></a>
+
+**Backend and AI**<br>
+<a name="skill-python"><img src="https://img.shields.io/badge/Python-10201f?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
+<a name="skill-fastapi"><img src="https://img.shields.io/badge/FastAPI-10201f?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
+<a name="skill-java"><img src="https://img.shields.io/badge/Java-10201f?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></a>
 <a name="skill-pytorch"><img src="https://img.shields.io/badge/PyTorch-10201f?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"></a>
 <a name="skill-docker"><img src="https://img.shields.io/badge/Docker-10201f?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"></a>
+
+**Security**<br>
 <a name="skill-burp-suite"><img src="https://img.shields.io/badge/Burp_Suite-10201f?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"></a>
 <a name="skill-owasp-zap"><img src="https://img.shields.io/badge/OWASP_ZAP-10201f?style=for-the-badge&amp;logo=zap&amp;logoColor=white" alt="OWASP ZAP"></a>
 <a name="skill-splunk"><img src="https://img.shields.io/badge/Splunk-10201f?style=for-the-badge" alt="Splunk"></a>

@@ -1,6 +1,6 @@
 <a name="top"><img src="banner.svg" width="100%" alt="Enugula Rohit. I build desktop apps and secure networks."></a>
 
-I'm Rohit, a B.Tech Computer Science student specializing in cybersecurity at SRM Institute of Science and Technology, Chennai. I build desktop apps and secure networks, and I'm currently working on MeshGuard, a self-hosted zero-trust mesh network.
+I'm Rohit, a B.Tech Computer Science student specializing in cybersecurity at SRM Institute of Science and Technology, Chennai. I build desktop apps and secure networks.
 
 ## Seek
 
@@ -54,23 +54,10 @@ A fast, private launcher and file search for Windows. Press Alt+Space, type, and
 
 </details>
 
-<details>
-<summary><b>MeshGuard</b>: a self-hosted zero-trust mesh network (in progress)</summary>
-<br>
-
-My college minor project. A mesh network links devices directly to each other, and zero trust means no device is trusted just for being on the network. The code isn't public yet.
-
-</details>
-
 ## Activity
 
 <a href="https://github.com/Rohit-1123?tab=repositories"><img src="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/stats.svg" height="170" alt="GitHub stats for Rohit-1123"></a>
 <a href="https://github.com/Rohit-1123?tab=repositories"><img src="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/top-langs.svg" height="170" alt="Most used languages in Rohit-1123's public repositories"></a>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/snake-dark.svg">
-  <a name="snake"><img src="https://raw.githubusercontent.com/Rohit-1123/Rohit-1123/output/snake.svg" width="100%" alt="A snake eating its way through my GitHub contribution graph"></a>
-</picture>
 
 ## Contact
 

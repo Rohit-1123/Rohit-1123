@@ -36,8 +36,7 @@ A fast, private launcher and file search for Windows. Press Alt+Space, type, and
 <a name="skill-yolo"><img src="https://img.shields.io/badge/YOLO-10201f?style=for-the-badge&amp;logo=yolo&amp;logoColor=white" alt="YOLO"></a>
 <a name="skill-roboflow"><img src="https://img.shields.io/badge/Roboflow-10201f?style=for-the-badge&amp;logo=roboflow&amp;logoColor=white" alt="Roboflow"></a>
 <a name="skill-numpy"><img src="https://img.shields.io/badge/NumPy-10201f?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"></a>
-<a name="skill-pandas"><img src="https://img.shields.io/badge/Pandas-10201f?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"></a><br>
-Deep learning, computer vision, object detection, LLM integration with the Groq API, prompt engineering and data analysis.
+<a name="skill-pandas"><img src="https://img.shields.io/badge/Pandas-10201f?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"></a>
 
 **Apps and backend**<br>
 <a name="skill-react"><img src="https://img.shields.io/badge/React-10201f?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React"></a>

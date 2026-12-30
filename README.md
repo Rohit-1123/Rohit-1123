@@ -13,8 +13,6 @@
 
 ## Seek
 
-<a href="https://github.com/Rohit-1123/Seek"><img src="seek.png" width="100%" alt="Seek showing results for the word solar, grouped by kind, with a preview of a PDF report beside them"></a>
-
 A fast, private launcher and file search for Windows. Press Alt+Space, type, and hit Enter.
 
 [![Download for Windows](https://img.shields.io/badge/Download_for_Windows-10201f?style=for-the-badge)](https://github.com/Rohit-1123/Seek/releases/latest)
@@ -22,18 +20,36 @@ A fast, private launcher and file search for Windows. Press Alt+Space, type, and
 
 ## Skills
 
-**Desktop and web**<br>
-<a name="skill-rust"><img src="https://img.shields.io/badge/Rust-10201f?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust"></a>
-<a name="skill-tauri"><img src="https://img.shields.io/badge/Tauri-10201f?style=for-the-badge&amp;logo=tauri&amp;logoColor=white" alt="Tauri"></a>
-<a name="skill-typescript"><img src="https://img.shields.io/badge/TypeScript-10201f?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
-<a name="skill-react"><img src="https://img.shields.io/badge/React-10201f?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React"></a>
-
-**Backend and AI**<br>
+**Languages**<br>
 <a name="skill-python"><img src="https://img.shields.io/badge/Python-10201f?style=for-the-badge&amp;logo=python&amp;logoColor=white" alt="Python"></a>
-<a name="skill-fastapi"><img src="https://img.shields.io/badge/FastAPI-10201f?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
 <a name="skill-java"><img src="https://img.shields.io/badge/Java-10201f?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java"></a>
+<a name="skill-c"><img src="https://img.shields.io/badge/C-10201f?style=for-the-badge&amp;logo=c&amp;logoColor=white" alt="C"></a>
+<a name="skill-cpp"><img src="https://img.shields.io/badge/C%2B%2B-10201f?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++"></a>
+<a name="skill-javascript"><img src="https://img.shields.io/badge/JavaScript-10201f?style=for-the-badge&amp;logo=javascript&amp;logoColor=white" alt="JavaScript"></a>
+<a name="skill-typescript"><img src="https://img.shields.io/badge/TypeScript-10201f?style=for-the-badge&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></a>
+<a name="skill-rust"><img src="https://img.shields.io/badge/Rust-10201f?style=for-the-badge&amp;logo=rust&amp;logoColor=white" alt="Rust"></a>
+<a name="skill-sql"><img src="https://img.shields.io/badge/SQL-10201f?style=for-the-badge" alt="SQL"></a>
+
+**AI and machine learning**<br>
 <a name="skill-pytorch"><img src="https://img.shields.io/badge/PyTorch-10201f?style=for-the-badge&amp;logo=pytorch&amp;logoColor=white" alt="PyTorch"></a>
+<a name="skill-opencv"><img src="https://img.shields.io/badge/OpenCV-10201f?style=for-the-badge&amp;logo=opencv&amp;logoColor=white" alt="OpenCV"></a>
+<a name="skill-yolo"><img src="https://img.shields.io/badge/YOLO-10201f?style=for-the-badge&amp;logo=yolo&amp;logoColor=white" alt="YOLO"></a>
+<a name="skill-roboflow"><img src="https://img.shields.io/badge/Roboflow-10201f?style=for-the-badge&amp;logo=roboflow&amp;logoColor=white" alt="Roboflow"></a>
+<a name="skill-numpy"><img src="https://img.shields.io/badge/NumPy-10201f?style=for-the-badge&amp;logo=numpy&amp;logoColor=white" alt="NumPy"></a>
+<a name="skill-pandas"><img src="https://img.shields.io/badge/Pandas-10201f?style=for-the-badge&amp;logo=pandas&amp;logoColor=white" alt="Pandas"></a><br>
+Deep learning, computer vision, object detection, LLM integration with the Groq API, prompt engineering and data analysis.
+
+**Apps and backend**<br>
+<a name="skill-react"><img src="https://img.shields.io/badge/React-10201f?style=for-the-badge&amp;logo=react&amp;logoColor=white" alt="React"></a>
+<a name="skill-nextjs"><img src="https://img.shields.io/badge/Next.js-10201f?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js"></a>
+<a name="skill-tauri"><img src="https://img.shields.io/badge/Tauri-10201f?style=for-the-badge&amp;logo=tauri&amp;logoColor=white" alt="Tauri"></a>
+<a name="skill-fastapi"><img src="https://img.shields.io/badge/FastAPI-10201f?style=for-the-badge&amp;logo=fastapi&amp;logoColor=white" alt="FastAPI"></a>
 <a name="skill-docker"><img src="https://img.shields.io/badge/Docker-10201f?style=for-the-badge&amp;logo=docker&amp;logoColor=white" alt="Docker"></a>
+
+**Databases**<br>
+<a name="skill-sqlite"><img src="https://img.shields.io/badge/SQLite-10201f?style=for-the-badge&amp;logo=sqlite&amp;logoColor=white" alt="SQLite"></a>
+<a name="skill-postgresql"><img src="https://img.shields.io/badge/PostgreSQL-10201f?style=for-the-badge&amp;logo=postgresql&amp;logoColor=white" alt="PostgreSQL"></a>
+<a name="skill-mongodb"><img src="https://img.shields.io/badge/MongoDB-10201f?style=for-the-badge&amp;logo=mongodb&amp;logoColor=white" alt="MongoDB"></a>
 
 **Security**<br>
 <a name="skill-burp-suite"><img src="https://img.shields.io/badge/Burp_Suite-10201f?style=for-the-badge&amp;logo=burpsuite&amp;logoColor=white" alt="Burp Suite"></a>
@@ -75,5 +91,5 @@ A fast, private launcher and file search for Windows. Press Alt+Space, type, and
 
 ## Contact
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-10201f?style=for-the-badge)](https://www.linkedin.com/in/enugula-rohit/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-10201f?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ0NyAyMC40NTJoLTMuNTU0di01LjU2OWMwLTEuMzI4LS4wMjctMy4wMzctMS44NTItMy4wMzctMS44NTMgMC0yLjEzNiAxLjQ0NS0yLjEzNiAyLjkzOXY1LjY2N0g5LjM1MVY5aDMuNDE0djEuNTYxaC4wNDZjLjQ3Ny0uOSAxLjYzNy0xLjg1IDMuMzctMS44NSAzLjYwMSAwIDQuMjY3IDIuMzcgNC4yNjcgNS40NTV2Ni4yODZ6TTUuMzM3IDcuNDMzYy0xLjE0NCAwLTIuMDYzLS45MjYtMi4wNjMtMi4wNjUgMC0xLjEzOC45Mi0yLjA2MyAyLjA2My0yLjA2MyAxLjE0IDAgMi4wNjQuOTI1IDIuMDY0IDIuMDYzIDAgMS4xMzktLjkyNSAyLjA2NS0yLjA2NCAyLjA2NXptMS43ODIgMTMuMDE5SDMuNTU1VjloMy41NjR2MTEuNDUyek0yMi4yMjUgMEgxLjc3MUMuNzkyIDAgMCAuNzc0IDAgMS43Mjl2MjAuNTQyQzAgMjMuMjI3Ljc5MiAyNCAxLjc3MSAyNGgyMC40NTFDMjMuMiAyNCAyNCAyMy4yMjcgMjQgMjIuMjcxVjEuNzI5QzI0IC43NzQgMjMuMiAwIDIyLjIyMiAwaC4wMDN6Ii8%2BPC9zdmc%2B)](https://www.linkedin.com/in/enugula-rohit/)
 [![Email](https://img.shields.io/badge/Email-10201f?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rohit86614@gmail.com)

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-labelledby="t d">
+<title id="t">Enugula Rohit</title>
+<desc id="d">I build desktop apps and secure networks. Dots travel along the links of a mesh network.</desc>
+<style>
+text{font-family:"Segoe UI",system-ui,-apple-system,"Helvetica Neue",Arial,sans-serif}
+.link{stroke:#2f5d57;stroke-width:2}
+.node{fill:#10201f;stroke:#5fb8a5;stroke-width:3}
+.dot{fill:#b6f2dc;transform:translate(calc((var(--x1) + var(--x2))/2),calc((var(--y1) + var(--y2))/2));animation:move 4s linear infinite}
+@keyframes move{from{transform:translate(var(--x1),var(--y1))}to{transform:translate(var(--x2),var(--y2))}}
+@media (prefers-reduced-motion:reduce){.dot{animation:none}}
+</style>
+<rect width="1200" height="300" fill="#10201f"/>
+<text x="60" y="150" font-size="84" font-weight="700" fill="#f2f7f5">Enugula Rohit</text>
+<text x="63" y="207" font-size="33" fill="#a9c9c1">I build desktop apps and secure networks.</text>
+<line class="link" x1="790" y1="70" x2="930" y2="45"/>
+<line class="link" x1="930" y1="45" x2="1075" y2="85"/>
+<line class="link" x1="790" y1="70" x2="845" y2="165"/>
+<line class="link" x1="930" y1="45" x2="985" y2="150"/>
+<line class="link" x1="845" y1="165" x2="985" y2="150"/>
+<line class="link" x1="1075" y1="85" x2="985" y2="150"/>
+<line class="link" x1="1075" y1="85" x2="1130" y2="185"/>
+<line class="link" x1="985" y1="150" x2="1130" y2="185"/>
+<line class="link" x1="845" y1="165" x2="775" y2="245"/>
+<line class="link" x1="845" y1="165" x2="915" y2="255"/>
+<line class="link" x1="985" y1="150" x2="1050" y2="240"/>
+<line class="link" x1="915" y1="255" x2="1050" y2="240"/>
+<line class="link" x1="775" y1="245" x2="915" y2="255"/>
+<line class="link" x1="1130" y1="185" x2="1050" y2="240"/>
+<circle class="dot" r="5" style="--x1:790px;--y1:70px;--x2:930px;--y2:45px;animation-delay:-0.0s;animation-duration:3.0s"/>
+<circle class="dot" r="5" style="--x1:985px;--y1:150px;--x2:1075px;--y2:85px;animation-delay:-0.7s;animation-duration:3.6s"/>
+<circle class="dot" r="5" style="--x1:845px;--y1:165px;--x2:985px;--y2:150px;animation-delay:-1.4s;animation-duration:4.2s"/>
+<circle class="dot" r="5" style="--x1:1130px;--y1:185px;--x2:1075px;--y2:85px;animation-delay:-2.1s;animation-duration:4.8s"/>
+<circle class="dot" r="5" style="--x1:775px;--y1:245px;--x2:845px;--y2:165px;animation-delay:-2.8s;animation-duration:3.0s"/>
+<circle class="dot" r="5" style="--x1:1050px;--y1:240px;--x2:985px;--y2:150px;animation-delay:-3.5s;animation-duration:3.6s"/>
+<circle class="dot" r="5" style="--x1:915px;--y1:255px;--x2:1050px;--y2:240px;animation-delay:-4.2s;animation-duration:4.2s"/>
+<circle class="dot" r="5" style="--x1:985px;--y1:150px;--x2:930px;--y2:45px;animation-delay:-4.9s;animation-duration:4.8s"/>
+<circle class="dot" r="5" style="--x1:1130px;--y1:185px;--x2:1050px;--y2:240px;animation-delay:-5.6s;animation-duration:3.0s"/>
+<circle class="node" cx="790" cy="70" r="10"/>
+<circle class="node" cx="930" cy="45" r="10"/>
+<circle class="node" cx="1075" cy="85" r="10"/>
+<circle class="node" cx="845" cy="165" r="10"/>
+<circle class="node" cx="985" cy="150" r="10"/>
+<circle class="node" cx="1130" cy="185" r="10"/>
+<circle class="node" cx="775" cy="245" r="10"/>
+<circle class="node" cx="915" cy="255" r="10"/>
+<circle class="node" cx="1050" cy="240" r="10"/>
+</svg>
